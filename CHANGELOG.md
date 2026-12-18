@@ -5,6 +5,16 @@ All notable changes to this project will be documented in this file.
 The format is based on [Keep a Changelog](http://keepachangelog.com/)
 and this project adheres to [Semantic Versioning](http://semver.org/).
 
+## [1.13.0] - 2027-01-11
+
+### Fixed
+- Require brotli-python 1.2.1 or newer in conda environments to fix CVE-2026-111497 (Broccoli2Shell) [#224](https://github.com/IN-CORE/pyincore-viz/issues/224)
+
+### Changed
+- Minimum Python raised to 3.11 and NumPy upgraded to 2.4 [#217](https://github.com/IN-CORE/pyincore-viz/issues/217)
+- Minimum pyincore raised to 1.23.0, the first release that allows NumPy 2 [#217](https://github.com/IN-CORE/pyincore-viz/issues/217)
+- Conda and pip build pipelines updated for Python 3.11 [#221](https://github.com/IN-CORE/pyincore-viz/issues/221)
+
 ## [1.12.0] - 2025-07-21
 
 ### Added
