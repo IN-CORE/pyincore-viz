@@ -5,7 +5,7 @@ All notable changes to this project will be documented in this file.
 The format is based on [Keep a Changelog](http://keepachangelog.com/)
 and this project adheres to [Semantic Versioning](http://semver.org/).
 
-## [1.13.0] - 2026-12-18
+## [1.13.0] - 2027-01-11
 
 ### Fixed
 - Require brotli-python 1.2.1 or newer in conda environments to fix CVE-2026-111497 (Broccoli2Shell) [#224](https://github.com/IN-CORE/pyincore-viz/issues/224)
